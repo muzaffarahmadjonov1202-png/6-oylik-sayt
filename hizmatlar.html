@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BMW Servis va Xizmatlar — BMW Uzbekistan</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-950 text-gray-100 font-sans antialiased selection:bg-blue-600 selection:text-white">
+
+    <!-- NAVIGATSIYA -->
+    <header class="bg-black/90 backdrop-blur-md border-b border-gray-900 sticky top-0 z-50 transition-all">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-20">
+                
+                <!-- BMW Dumaloq Logotipi Simulyatsiyasi -->
+                <a href="#" class="flex items-center space-x-3 group">
+                    <div class="w-10 h-10 rounded-full border-2 border-blue-500 flex items-center justify-center font-black text-xs tracking-tighter bg-gradient-to-br from-blue-600 via-white to-black text-black group-hover:scale-105 transition-transform">
+                        M
+                    </div>
+                    <span class="text-xl font-bold tracking-widest text-white">BMW <span class="text-blue-500 font-light">UZB</span></span>
+                </a>
+
+                <!-- Desktop Menyusi -->
+                <nav class="hidden md:flex space-x-8 text-sm font-medium tracking-wide uppercase">
+                    <a href="index.html" class="">Modellar</a>
+                    <a href="Elektromobillar.html" class="text-gray-400 hover:text-white transition-colors">Elektromobillar</a>
+                    <a href="hizmatlar.html" class="text-white border-b-2 border-blue-500 pb-1 transition-all duration-300">Xizmatlar</a>
+                    <a href="dilerlik.html" class="text-gray-400 hover:text-white transition-colors">Dilerlik</a>
+                </nav>
+
+                <!-- Aloqa / Konfigurator Tugmasi -->
+                <div class="hidden md:block">
+                    <a href="test-drive.html" class="border border-white/20 hover:border-blue-500 hover:bg-blue-600 text-white text-xs font-bold uppercase tracking-widest px-5 py-3 rounded-none transition-all">
+                        Test Drive
+                    </a>
+                </div>
+
+                <!-- BURGER TUGMASI (id="js-btn" qo'shildi) -->
+                <div class="flex md:hidden">
+                    <button id="js-btn" class="text-gray-400 hover:text-white p-2 focus:outline-none select-none">
+                        <svg class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/>
+                        </svg>
+                    </button>
+                </div>
+
+            </div>
+        </div>
+
+        <!-- Mobil Menyu (Dastlab "hidden" va id="js-menu" qo'shildi) -->
+        <div id="js-menu" class="hidden md:hidden bg-black/95 border-b border-gray-900 px-6 space-y-3 pb-6">
+            <a href="index.html" class="block py-2 text-sm font-medium text-white border-b border-gray-900">Modellar</a>
+            <a href="Elektromobillar.html" class="block py-2 text-sm font-medium text-gray-400 hover:text-white border-b border-gray-900">Elektromobillar</a>
+            <a href="hizmatlar.html" class="block py-2 text-sm font-medium text-gray-400 hover:text-white border-b border-gray-900">Xizmatlar</a>
+            <a href="dilerlik.html" class="block py-2 text-sm font-medium text-gray-400 hover:text-white border-b border-gray-900">Dilerlik</a>
+            <a href="test-drive.html" class="block w-full text-center bg-blue-600 text-white text-xs font-bold uppercase py-3 mt-4">Test Drive</a>
+        </div>
+    </header>
+
+    <!-- SIZNING SCRIPTINGIZ -->
+    <script>
+        let btn = document.getElementById("js-btn")
+        let menu = document.getElementById("js-menu")
+
+        btn.onclick = function () {
+            menu.classList.toggle("hidden")
+        }
+    </script>
+
+    <!-- XIZMATLAR RO'YXATI -->
+    <main class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 py-20">
+        <div class="text-center mb-16">
+            <span class="text-blue-500 text-xs font-bold uppercase tracking-widest">Mukammal xizmat sifati</span>
+            <h1 class="text-3xl sm:text-4xl font-extrabold text-white mt-2">BMW SERVIS VA XIZMATLAR</h1>
+        </div>
+
+        <div class="space-y-6">
+            <!-- Xizmat 1 -->
+            <div class="bg-zinc-900/40 border border-zinc-900 p-8 flex flex-col md:flex-row justify-between items-start md:items-center gap-6">
+                <div>
+                    <h3 class="text-xl font-bold text-white">Rasmiy Texnik Xizmat ko'rsatish (TO)</h3>
+                    <p class="text-gray-400 text-sm mt-2 max-w-xl">Sizning BMW avtomobilingiz zavod standartlariga javob beradigan maxsus uskunalar yordamida sertifikatlangan ustalar tomonidan ko'rikdan o'tkaziladi.</p>
+                </div>
+                <button class="border border-white/20 hover:bg-white hover:text-black text-xs font-bold uppercase tracking-wider px-6 py-3 transition-all whitespace-nowrap">Navbatga yozilish</button>
+            </div>
+            <!-- Xizmat 2 -->
+            <div class="bg-zinc-900/40 border border-zinc-900 p-8 flex flex-col md:flex-row justify-between items-start md:items-center gap-6">
+                <div>
+                    <h3 class="text-xl font-bold text-white">Original Ehtiyot Qismlari</h3>
+                    <p class="text-gray-400 text-sm mt-2 max-w-xl">Faqatgina Germaniyadan keltirilgan original ehtiyot qismlari va aksessuarlar. Har bir qism uchun rasmiy kafolat taqdim etiladi.</p>
+                </div>
+                <button class="border border-white/20 hover:bg-white hover:text-black text-xs font-bold uppercase tracking-wider px-6 py-3 transition-all whitespace-nowrap">Kataloglarni ko'rish</button>
+            </div>
+            <!-- Xizmat 3 -->
+            <div class="bg-zinc-900/40 border border-zinc-900 p-8 flex flex-col md:flex-row justify-between items-start md:items-center gap-6">
+                <div>
+                    <h3 class="text-xl font-bold text-white">Kafolat va Yo'ldagi Yordam</h3>
+                    <p class="text-gray-400 text-sm mt-2 max-w-xl">O'zbekiston bo'ylab 24/7 rejimida ishlaydigan evakuatsiya va tezkor texnik yordam tizimi dilerlik tarmog'i tomonidan bepul taqdim etiladi.</p>
+                </div>
+                <button class="border border-white/20 hover:bg-white hover:text-black text-xs font-bold uppercase tracking-wider px-6 py-3 transition-all whitespace-nowrap">Aloqaga chiqish</button>
+            </div>
+        </div>
+    </main>
+
+    <footer class="bg-black border-t border-zinc-900 pt-16 pb-8 text-gray-400">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            
+            <!-- Yuqori qism: Brend va Obuna bo'lish (Newsletter) -->
+            <div class="grid grid-cols-1 lg:grid-cols-3 gap-12 pb-12 border-b border-zinc-900/80">
+                <div class="lg:col-span-1">
+                    <a href="#" class="flex items-center space-x-3 group mb-4">
+                        <div class="w-9 h-9 rounded-full border-2 border-blue-500 flex items-center justify-center font-black text-xs tracking-tighter bg-gradient-to-br from-blue-600 via-white to-black text-black">
+                            M
+                        </div>
+                        <span class="text-lg font-bold tracking-widest text-white">BMW <span class="text-blue-500 font-light">UZB</span></span>
+                    </a>
+                    <p class="text-xs text-zinc-500 leading-relaxed max-w-sm">
+                        O‘zbekistondagi rasmiy dilerlik maketi. BMW dunyosidagi eng so‘nggi texnologiyalar, haydash zavqi va hashamat olami.
+                    </p>
+                </div>
+                
+                <div class="lg:col-span-2 flex flex-col sm:flex-row sm:items-center justify-between gap-6 bg-zinc-900/30 p-6 border border-zinc-900/60 rounded-none">
+                    <div>
+                        <h4 class="text-white text-xs font-bold uppercase tracking-wider">Eksklyuziv yangiliklardan xabardor bo‘ling</h4>
+                        <p class="text-zinc-500 text-[11px] mt-1">Yangi modellar va maxsus takliflar haqida birinchilardan bo‘lib biling.</p>
+                    </div>
+                    <form class="flex w-full sm:w-auto max-w-md" onsubmit="event.preventDefault(); alert('Obuna bo\'lganingiz uchun rahmat!');">
+                        <input type="email" required placeholder="E-mail manzilingiz" class="w-full sm:w-64 bg-zinc-950 border border-zinc-800 focus:border-blue-500 text-white text-xs p-3 outline-none transition-colors">
+                        <button type="submit" class="bg-blue-600 hover:bg-blue-700 text-white text-xs font-bold uppercase tracking-wider px-5 transition-colors">Obuna</button>
+                    </form>
+                </div>
+            </div>
+
+            <!-- O'rta qism: Havolalar ustunlari -->
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-8 py-12 text-xs uppercase tracking-wider">
+                
+                <!-- 1-Ustun -->
+                <div>
+                    <h3 class="text-white font-bold mb-4 tracking-widest text-[11px] border-l-2 border-blue-500 pl-2">Modellar</h3>
+                    <ul class="space-y-2.5 text-zinc-500">
+                        <li><a href="modellar.html" class="hover:text-white transition-colors">M-Seriya</a></li>
+                        <li><a href="modellar.html" class="hover:text-white transition-colors">X-Seriya</a></li>
+                        <li><a href="elektromobillar.html" class="hover:text-white transition-colors">BMW i (Elektr)</a></li>
+                        <li><a href="modellar.html" class="hover:text-white transition-colors">Sedanlar & Coupé</a></li>
+                    </ul>
+                </div>
+
+                <!-- 2-Ustun -->
+                <div>
+                    <h3 class="text-white font-bold mb-4 tracking-widest text-[11px] border-l-2 border-blue-500 pl-2">Xizmatlar</h3>
+                    <ul class="space-y-2.5 text-zinc-500">
+                        <li><a href="xizmatlar.html" class="hover:text-white transition-colors">Texnik Servis</a></li>
+                        <li><a href="xizmatlar.html" class="hover:text-white transition-colors">Original qismlar</a></li>
+                        <li><a href="xizmatlar.html" class="hover:text-white transition-colors">Kafolat shartlari</a></li>
+                        <li><a href="test-drive.html" class="hover:text-white transition-colors">Test Drivega yozilish</a></li>
+                    </ul>
+                </div>
+
+                <!-- 3-Ustun -->
+                <div>
+                    <h3 class="text-white font-bold mb-4 tracking-widest text-[11px] border-l-2 border-blue-500 pl-2">Kompaniya</h3>
+                    <ul class="space-y-2.5 text-zinc-500">
+                        <li><a href="dilerlik.html" class="hover:text-white transition-colors">Biz haqimizda</a></li>
+                        <li><a href="dilerlik.html" class="hover:text-white transition-colors">Dilerlik manzili</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors">Bo‘sh ish o‘rinlari</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors">Yangiliklar</a></li>
+                    </ul>
+                </div>
+
+                <!-- 4-Ustun: Aloqa -->
+                <div>
+                    <h3 class="text-white font-bold mb-4 tracking-widest text-[11px] border-l-2 border-blue-500 pl-2">Aloqa Markazi</h3>
+                    <ul class="space-y-2.5 text-zinc-500 normal-case tracking-normal">
+                        <li class="text-blue-500 font-bold text-sm tracking-wider">+998 (71) 200-00-00</li>
+                        <li class="text-[11px] uppercase tracking-wider text-zinc-600 mt-2">Ijtimoiy tarmoqlar:</li>
+                        <li class="flex space-x-4 pt-1">
+                            <a href="#" class="text-zinc-500 hover:text-white transition-colors uppercase tracking-widest text-[10px] font-bold">Instagram</a>
+                            <a href="#" class="text-zinc-500 hover:text-white transition-colors uppercase tracking-widest text-[10px] font-bold">Telegram</a>
+                            <a href="#" class="text-zinc-500 hover:text-white transition-colors uppercase tracking-widest text-[10px] font-bold">YouTube</a>
+                        </li>
+                    </ul>
+                </div>
+
+            </div>
+
+            <!-- Pastki qism: Huquqlar va Qo'shimcha havolalar -->
+            <div class="pt-8 border-t border-zinc-900/80 flex flex-col md:flex-row items-center justify-between gap-4 text-[10px] text-zinc-600 uppercase tracking-widest">
+                <p>&copy; 2026 BMW Uzbekistan. Barcha huquqlar himoyalangan.</p>
+                <div class="flex space-x-6">
+                    <a href="#" class="hover:text-zinc-400 transition-colors">Maxfiylik siyosati</a>
+                    <a href="#" class="hover:text-zinc-400 transition-colors">Foydalanish shartlari</a>
+                    <a href="#" class="hover:text-zinc-400 transition-colors">Cookie sozlamalari</a>
+                </div>
+            </div>
+
+        </div>
+    </footer>
+</body>
+</html>
